@@ -1,0 +1,13 @@
+# Raw and processed data
+Data/*.root
+Data/*.parquet
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# OS files
+desktop.ini
+.DS_Store
